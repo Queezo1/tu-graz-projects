@@ -22,7 +22,7 @@ A card game for 2 to 5 players with action cards and ration management.
 - Classes, inheritance, virtual functions, constructors and destructors, strings and file streams, `std::vector`.
 - Tech: C++20, Make.
 
-## Lab Notes REST API (Java, OOP2)
+## Notebooks REST API (Java, OOP2)
 
 A REST API for notebooks and their entries with request validation and structured error responses through a global exception handler.
 
