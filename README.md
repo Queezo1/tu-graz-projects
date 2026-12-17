@@ -6,11 +6,11 @@ Overview of the programming projects from my Software Engineering and Management
 
 For projects that are fully my own, see my other repositories: `vinted-monitoring-bot` and `claude-multi-agent-web-hub`.
 
-## Game Bot "90grad" (C++, team of three, Algorithms and Games, since Oct 2026)
+## Game Bot "90grad" (C++, team of four, Algorithms and Games, since Oct 2026)
 
 A bot for a two-player board game that plays online against the bots of other teams.
 
-- Our team ranks #3 on the course's Elo leaderboard (as of 30 Nov 2026): 958 wins, 6 defeats, no draws, 1,020 matches.
+- Our team ranks #3 on the course's Elo leaderboard (as of 30 Nov 2026): 958 wins, 6 defeats, no draws.
 - My part: the move generation, the first evaluation function and the negamax search with alpha-beta pruning and move ordering. I checked that it returns the same results as plain negamax.
 - Tech: C++.
 
